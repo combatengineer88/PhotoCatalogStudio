@@ -1,11 +1,11 @@
 [Setup]
 AppId=PhotoCatalogStudio
 AppName=Photo Catalog Studio
-AppVersion=1.0.0
+AppVersion=1.0.1
 DefaultDirName={localappdata}\Programs\PhotoCatalogStudio
 PrivilegesRequired=lowest
 OutputDir=dist
-OutputBaseFilename=PhotoCatalogStudio_1.0.0_Setup
+OutputBaseFilename=PhotoCatalogStudio_1.0.1_Setup
 Compression=lzma2
 SolidCompression=yes
 ArchitecturesAllowed=x64compatible
