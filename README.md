@@ -6,3 +6,6 @@ Explicit media-specific table columns, collection preview, theme styling, live s
 
 ### v1.0.2
 Explicit selected, hover and normal tab/list backgrounds and text, matched selected table-cell foregrounds, darker accent buttons for contrast. Retains all data and scan/playback behavior. Requires Windows visual acceptance testing.
+
+### v1.1.0
+Movie Studio-derived theme dictionary, matching header and dashboard cards; retains existing catalog functionality.
