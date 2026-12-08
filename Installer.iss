@@ -2,11 +2,11 @@
 SetupIconFile=src\PhotoCatalogStudio.ico
 AppId=PhotoCatalogStudio
 AppName=Photo Catalog Studio
-AppVersion=1.2.0
+AppVersion=1.2.1
 DefaultDirName={localappdata}\Programs\PhotoCatalogStudio
 PrivilegesRequired=lowest
 OutputDir=dist
-OutputBaseFilename=PhotoCatalogStudio_1.2.0_Setup
+OutputBaseFilename=PhotoCatalogStudio_1.2.1_Setup
 Compression=lzma2
 SolidCompression=yes
 ArchitecturesAllowed=x64compatible
