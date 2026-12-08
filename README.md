@@ -9,3 +9,6 @@ Explicit selected, hover and normal tab/list backgrounds and text, matched selec
 
 ### v1.1.0
 Movie Studio-derived theme dictionary, matching header and dashboard cards; retains existing catalog functionality.
+
+### v1.1.1
+Embedded approved Windows application, window and installer artwork.
