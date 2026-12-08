@@ -12,3 +12,6 @@ Movie Studio-derived theme dictionary, matching header and dashboard cards; reta
 
 ### v1.1.1
 Embedded approved Windows application, window and installer artwork.
+
+### v1.2.0
+Offline searchable Help Center with contextual F1, direct tab navigation, linked topics and persistent setup checklist.
